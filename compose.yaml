@@ -28,4 +28,4 @@ models:
   qwen3:
     # pre-pull the model when starting Docker Model Runner
     model: ai/qwen3:latest
-    # context_size: 131000  # 7.6 GB VRAM
+    context_size: 131000  # 7.6 GB VRAM
